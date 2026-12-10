@@ -724,6 +724,23 @@ window.onload = function() {
 })();
 /* ZAPPY_CUSTOM_JS_END:45a27fc246e7 */
 
+/* ZAPPY_CUSTOM_JS_START:7f3e8b14c95e */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function(){var docEl=document.documentElement;function loadGTM(){if(window.__gtmLoaded)return;window.__gtmLoaded=true;var w=window,d=document,s=d.createElement('script'),st='script';s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=GTM-NDL2SFZD';var f=d.getElementsByTagName(st)[0];f.parentNode.insertBefore(s,f);}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',loadGTM);}else{loadGTM();}})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:7f3e8b14c95e */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
